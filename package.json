@@ -1,0 +1,44 @@
+{
+  "name": "schemaforge-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency stdio-to-HTTP MCP bridge for the SchemaForge remote MCP server (schema converters, webhook kits, cron analysis, schema diffs).",
+  "type": "module",
+  "bin": {
+    "schemaforge-mcp": "./bin/schemaforge-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hutkobut-gif/schemaforge-mcp.git"
+  },
+  "homepage": "https://schemaforge.apps.grok.bot/mcp",
+  "bugs": {
+    "url": "https://github.com/hutkobut-gif/schemaforge-mcp/issues",
+    "email": "chestnutisland34@mail.grokbot.com"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "zod",
+    "typescript",
+    "openapi",
+    "schema-converter",
+    "webhooks",
+    "cron",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "start": "node ./bin/schemaforge-mcp.mjs",
+    "test": "node ./test/bridge.test.mjs"
+  }
+}

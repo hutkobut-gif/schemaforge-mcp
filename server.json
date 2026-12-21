@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hutkobut-gif/schemaforge-mcp",
+  "title": "SchemaForge MCP",
+  "description": "Convert JSON/SQL/OpenAPI/YAML/TS to Zod/Prisma/Drizzle/Pydantic, webhook kits, cron, schema diffs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://schemaforge.apps.grok.bot/mcp",
+  "repository": {
+    "url": "https://github.com/hutkobut-gif/schemaforge-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://schemaforge.apps.grok.bot/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: Bearer <SchemaForge Pro license token> to lift the free 150-line convert_schema limit.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
